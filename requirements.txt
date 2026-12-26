@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+asyncpg
+redis
+PyJWT
+bcrypt
+email-validator
+httpx
+pytest
